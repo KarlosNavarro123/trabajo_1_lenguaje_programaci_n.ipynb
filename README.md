@@ -1,0 +1,2 @@
+# trabajo_1_lenguaje_programaci_n.ipynb
+Inversion
